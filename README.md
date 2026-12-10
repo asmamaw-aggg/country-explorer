@@ -1,5 +1,6 @@
 # Country Explorer
 
+**Live demo:** https://asmamaw-aggg.github.io/country-explorer/
 A responsive web app for browsing countries. Search by name, filter by region, and save favorites that persist between visits.
 
 ![Country Explorer screenshot](screenshot.png)
